@@ -31,8 +31,12 @@
   * sensors?
   * omniwheels?
 
+## TODO
+* inventory available parts
+* determine feasability of meeting next week (5/23/15)
+
 # Goals for next meeting
-* Finalize chassis
+* Begin chassis build
 * Begin electronics
+* Have NXT ready
 * Begin experimenting with sensors
-* Have nxt to work with
