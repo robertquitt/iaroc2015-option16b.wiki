@@ -1,5 +1,7 @@
 In the below table, please change "Yes/No" to "Yes" or "No" depending on whether or not you'll be able to come on these dates and times. This is **due by the end of school Thursday, June 11**. We will use this data not only to see on what days to open the robotics room, but also to establish an all-hands meeting time.
 
+<!-- Please see notes on bottom also. -->
+
 <table>
 <thead>
 <tr><td>Date</td><td>11:30 AM to 1:30 PM</td><td>5:00 PM to 7:00 PM</td></tr>
