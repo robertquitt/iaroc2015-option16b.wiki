@@ -13,7 +13,7 @@ In the below table, please change "Yes/No" to "Yes" or "No" depending on whether
 <td>
 Robert Quitt: Yes/No <br />
 Quinten Yurek: Yes/No <br />
-Marga Fernandez: Yes/No <br />
+Marga Fernandez: No <br />
 Rachel Ottino: Yes/No <br />
 Mona Fariborzi: Yes/No <br />
 McKenna Stamp: Yes/No <br />
@@ -22,7 +22,7 @@ McKenna Stamp: Yes/No <br />
 <td>
 Robert Quitt: Yes/No <br />
 Quinten Yurek: Yes/No <br />
-Marga Fernandez: Yes/No <br />
+Marga Fernandez: No <br />
 Rachel Ottino: Yes/No <br />
 Mona Fariborzi: Yes/No <br />
 McKenna Stamp: Yes/No <br />
@@ -34,7 +34,7 @@ McKenna Stamp: Yes/No <br />
 <td>
 Robert Quitt: Yes/No <br />
 Quinten Yurek: Yes/No <br />
-Marga Fernandez: Yes/No <br />
+Marga Fernandez: Yes <br />
 Rachel Ottino: Yes/No <br />
 Mona Fariborzi: Yes/No <br />
 McKenna Stamp: Yes/No <br />
@@ -43,7 +43,7 @@ McKenna Stamp: Yes/No <br />
 <td>
 Robert Quitt: Yes/No <br />
 Quinten Yurek: Yes/No <br />
-Marga Fernandez: Yes/No <br />
+Marga Fernandez: No <br />
 Rachel Ottino: Yes/No <br />
 Mona Fariborzi: Yes/No <br />
 McKenna Stamp: Yes/No <br />
@@ -55,7 +55,7 @@ McKenna Stamp: Yes/No <br />
 <td>
 Robert Quitt: Yes/No <br />
 Quinten Yurek: Yes/No <br />
-Marga Fernandez: Yes/No <br />
+Marga Fernandez: Yes <br />
 Rachel Ottino: Yes/No <br />
 Mona Fariborzi: Yes/No <br />
 McKenna Stamp: Yes/No <br />
@@ -64,7 +64,7 @@ McKenna Stamp: Yes/No <br />
 <td>
 Robert Quitt: Yes/No <br />
 Quinten Yurek: Yes/No <br />
-Marga Fernandez: Yes/No <br />
+Marga Fernandez: Yes <br />
 Rachel Ottino: Yes/No <br />
 Mona Fariborzi: Yes/No <br />
 McKenna Stamp: Yes/No <br />
@@ -76,7 +76,7 @@ McKenna Stamp: Yes/No <br />
 <td>
 Robert Quitt: Yes/No <br />
 Quinten Yurek: Yes/No <br />
-Marga Fernandez: Yes/No <br />
+Marga Fernandez: Yes <br />
 Rachel Ottino: Yes/No <br />
 Mona Fariborzi: Yes/No <br />
 McKenna Stamp: Yes/No <br />
@@ -85,7 +85,7 @@ McKenna Stamp: Yes/No <br />
 <td>
 Robert Quitt: Yes/No <br />
 Quinten Yurek: Yes/No <br />
-Marga Fernandez: Yes/No <br />
+Marga Fernandez: Yes <br />
 Rachel Ottino: Yes/No <br />
 Mona Fariborzi: Yes/No <br />
 McKenna Stamp: Yes/No <br />
@@ -97,7 +97,7 @@ McKenna Stamp: Yes/No <br />
 <td>
 Robert Quitt: Yes/No <br />
 Quinten Yurek: Yes/No <br />
-Marga Fernandez: Yes/No <br />
+Marga Fernandez: Yes <br />
 Rachel Ottino: Yes/No <br />
 Mona Fariborzi: Yes/No <br />
 McKenna Stamp: Yes/No <br />
@@ -106,7 +106,7 @@ McKenna Stamp: Yes/No <br />
 <td>
 Robert Quitt: Yes/No <br />
 Quinten Yurek: Yes/No <br />
-Marga Fernandez: Yes/No <br />
+Marga Fernandez: Yes <br />
 Rachel Ottino: Yes/No <br />
 Mona Fariborzi: Yes/No <br />
 McKenna Stamp: Yes/No <br />
@@ -118,7 +118,7 @@ McKenna Stamp: Yes/No <br />
 <td>
 Robert Quitt: Yes/No <br />
 Quinten Yurek: Yes/No <br />
-Marga Fernandez: Yes/No <br />
+Marga Fernandez: Yes <br />
 Rachel Ottino: Yes/No <br />
 Mona Fariborzi: Yes/No <br />
 McKenna Stamp: Yes/No <br />
@@ -127,7 +127,7 @@ McKenna Stamp: Yes/No <br />
 <td>
 Robert Quitt: Yes/No <br />
 Quinten Yurek: Yes/No <br />
-Marga Fernandez: Yes/No <br />
+Marga Fernandez: Yes <br />
 Rachel Ottino: Yes/No <br />
 Mona Fariborzi: Yes/No <br />
 McKenna Stamp: Yes/No <br />
