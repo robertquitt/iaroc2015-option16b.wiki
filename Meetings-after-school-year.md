@@ -11,7 +11,7 @@ In the below table, please change "Yes/No" to "Yes" or "No" depending on whether
 <td>Friday, June 12</td>
 <!-- 11:30 AM to 1:30 PM -->
 <td>
-Robert Quitt: Yes/No <br />
+Robert Quitt: No <br />
 Quinten Yurek: Yes/No <br />
 Marga Fernandez: No <br />
 Rachel Ottino: Yes/No <br />
@@ -20,7 +20,7 @@ McKenna Stamp: Yes/No <br />
 </td>
 <!-- 5:00 PM to 7:00 PM -->
 <td>
-Robert Quitt: Yes/No <br />
+Robert Quitt: No <br />
 Quinten Yurek: Yes/No <br />
 Marga Fernandez: No <br />
 Rachel Ottino: Yes/No <br />
@@ -32,7 +32,7 @@ McKenna Stamp: Yes/No <br />
 <td>Saturday, June 13</td>
 <!-- 11:30 AM to 1:30 PM -->
 <td>
-Robert Quitt: Yes/No <br />
+Robert Quitt: No <br />
 Quinten Yurek: Yes/No <br />
 Marga Fernandez: Yes <br />
 Rachel Ottino: Yes/No <br />
@@ -41,7 +41,7 @@ McKenna Stamp: Yes/No <br />
 </td>
 <!-- 5:00 PM to 7:00 PM -->
 <td>
-Robert Quitt: Yes/No <br />
+Robert Quitt: No <br />
 Quinten Yurek: Yes/No <br />
 Marga Fernandez: No <br />
 Rachel Ottino: Yes/No <br />
@@ -53,7 +53,7 @@ McKenna Stamp: Yes/No <br />
 <td>Sunday, June 14</td>
 <!-- 11:30 AM to 1:30 PM -->
 <td>
-Robert Quitt: Yes/No <br />
+Robert Quitt: No <br />
 Quinten Yurek: Yes/No <br />
 Marga Fernandez: Yes <br />
 Rachel Ottino: Yes/No <br />
@@ -62,7 +62,7 @@ McKenna Stamp: Yes/No <br />
 </td>
 <!-- 5:00 PM to 7:00 PM -->
 <td>
-Robert Quitt: Yes/No <br />
+Robert Quitt: No <br />
 Quinten Yurek: Yes/No <br />
 Marga Fernandez: Yes <br />
 Rachel Ottino: Yes/No <br />
@@ -74,7 +74,7 @@ McKenna Stamp: Yes/No <br />
 <td>Monday, June 15</td>
 <!-- 11:30 AM to 1:30 PM -->
 <td>
-Robert Quitt: Yes/No <br />
+Robert Quitt: No <br />
 Quinten Yurek: Yes/No <br />
 Marga Fernandez: Yes <br />
 Rachel Ottino: Yes/No <br />
@@ -83,7 +83,7 @@ McKenna Stamp: Yes/No <br />
 </td>
 <!-- 5:00 PM to 7:00 PM -->
 <td>
-Robert Quitt: Yes/No <br />
+Robert Quitt: No <br />
 Quinten Yurek: Yes/No <br />
 Marga Fernandez: Yes <br />
 Rachel Ottino: Yes/No <br />
@@ -95,7 +95,7 @@ McKenna Stamp: Yes/No <br />
 <td>Tuesday, June 16</td>
 <!-- 11:30 AM to 1:30 PM -->
 <td>
-Robert Quitt: Yes/No <br />
+Robert Quitt: No <br />
 Quinten Yurek: Yes/No <br />
 Marga Fernandez: Yes <br />
 Rachel Ottino: Yes/No <br />
@@ -104,7 +104,7 @@ McKenna Stamp: Yes/No <br />
 </td>
 <!-- 5:00 PM to 7:00 PM -->
 <td>
-Robert Quitt: Yes/No <br />
+Robert Quitt: No <br />
 Quinten Yurek: Yes/No <br />
 Marga Fernandez: Yes <br />
 Rachel Ottino: Yes/No <br />
@@ -116,7 +116,7 @@ McKenna Stamp: Yes/No <br />
 <td>Wednesday, June 17</td>
 <!-- 11:30 AM to 1:30 PM -->
 <td>
-Robert Quitt: Yes/No <br />
+Robert Quitt: No <br />
 Quinten Yurek: Yes/No <br />
 Marga Fernandez: Yes <br />
 Rachel Ottino: Yes/No <br />
@@ -125,7 +125,7 @@ McKenna Stamp: Yes/No <br />
 </td>
 <!-- 5:00 PM to 7:00 PM -->
 <td>
-Robert Quitt: Yes/No <br />
+Robert Quitt: No <br />
 Quinten Yurek: Yes/No <br />
 Marga Fernandez: Yes <br />
 Rachel Ottino: Yes/No <br />
