@@ -33,7 +33,7 @@ McKenna Stamp: Yes/No <br />
 <!-- 11:30 AM to 1:30 PM -->
 <td>
 Robert Quitt: No <br />
-Quinten Yurek: Yes/No <br />
+Quinten Yurek: No <br />
 Marga Fernandez: Yes <br />
 Rachel Ottino: Yes/No <br />
 Mona Fariborzi: No <br />
@@ -42,7 +42,7 @@ McKenna Stamp: Yes/No <br />
 <!-- 5:00 PM to 7:00 PM -->
 <td>
 Robert Quitt: No <br />
-Quinten Yurek: Yes/No <br />
+Quinten Yurek: maybe <br />
 Marga Fernandez: No <br />
 Rachel Ottino: Yes/No <br />
 Mona Fariborzi: No <br />
@@ -54,7 +54,7 @@ McKenna Stamp: Yes/No <br />
 <!-- 11:30 AM to 1:30 PM -->
 <td>
 Robert Quitt: No <br />
-Quinten Yurek: Yes/No <br />
+Quinten Yurek: maybe  <br />
 Marga Fernandez: Yes <br />
 Rachel Ottino: Yes/No <br />
 Mona Fariborzi: No <br />
@@ -63,7 +63,7 @@ McKenna Stamp: Yes/No <br />
 <!-- 5:00 PM to 7:00 PM -->
 <td>
 Robert Quitt: No <br />
-Quinten Yurek: Yes/No <br />
+Quinten Yurek: maybe <br />
 Marga Fernandez: Yes <br />
 Rachel Ottino: Yes/No <br />
 Mona Fariborzi: Yes <br />
@@ -75,7 +75,7 @@ McKenna Stamp: Yes/No <br />
 <!-- 11:30 AM to 1:30 PM -->
 <td>
 Robert Quitt: No <br />
-Quinten Yurek: Yes/No <br />
+Quinten Yurek: maybe  <br />
 Marga Fernandez: Yes <br />
 Rachel Ottino: Yes/No <br />
 Mona Fariborzi: Yes <br />
@@ -84,7 +84,7 @@ McKenna Stamp: Yes/No <br />
 <!-- 5:00 PM to 7:00 PM -->
 <td>
 Robert Quitt: No <br />
-Quinten Yurek: Yes/No <br />
+Quinten Yurek: maybe <br />
 Marga Fernandez: Yes <br />
 Rachel Ottino: Yes/No <br />
 Mona Fariborzi: Yes <br />
@@ -96,7 +96,7 @@ McKenna Stamp: Yes/No <br />
 <!-- 11:30 AM to 1:30 PM -->
 <td>
 Robert Quitt: No <br />
-Quinten Yurek: Yes/No <br />
+Quinten Yurek: maybe <br />
 Marga Fernandez: Yes <br />
 Rachel Ottino: Yes/No <br />
 Mona Fariborzi: Yes <br />
@@ -105,7 +105,7 @@ McKenna Stamp: Yes/No <br />
 <!-- 5:00 PM to 7:00 PM -->
 <td>
 Robert Quitt: No <br />
-Quinten Yurek: Yes/No <br />
+Quinten Yurek: maybe <br />
 Marga Fernandez: Yes <br />
 Rachel Ottino: Yes/No <br />
 Mona Fariborzi: No <br />
@@ -117,7 +117,7 @@ McKenna Stamp: Yes/No <br />
 <!-- 11:30 AM to 1:30 PM -->
 <td>
 Robert Quitt: No <br />
-Quinten Yurek: Yes/No <br />
+Quinten Yurek: maybe <br />
 Marga Fernandez: Yes <br />
 Rachel Ottino: Yes/No <br />
 Mona Fariborzi: Yes <br />
@@ -126,7 +126,7 @@ McKenna Stamp: Yes/No <br />
 <!-- 5:00 PM to 7:00 PM -->
 <td>
 Robert Quitt: No <br />
-Quinten Yurek: Yes/No <br />
+Quinten Yurek: maybe <br />
 Marga Fernandez: Yes <br />
 Rachel Ottino: Yes/No <br />
 Mona Fariborzi: Yes <br />
