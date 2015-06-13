@@ -14,6 +14,7 @@ Welcome to our wiki!
 * [June 4](https://github.com/robertquitt/iaroc2015-option16b/wiki/6-4-15-Meeting-Summary)
 * [June 5](https://github.com/robertquitt/iaroc2015-option16b/wiki/6-5-15-Meeting-Summary)
 * [June 6](https://github.com/robertquitt/iaroc2015-option16b/wiki/6-6-15-Meeting-Summary)
+* [June 12](https://github.com/robertquitt/iaroc2015-option16b/wiki/6-12-15-Meeting-Summary)
 
 ### Calender/Agenda
 * [Calender]()
