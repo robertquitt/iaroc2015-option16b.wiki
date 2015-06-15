@@ -118,7 +118,7 @@ McKenna Stamp: Yes/No <br />
 <td>
 Robert Quitt: No <br />
 Quinten Yurek: maybe <br />
-Marga Fernandez: Yes <br />
+Marga Fernandez: No <br />
 Rachel Ottino: Yes/No <br />
 Mona Fariborzi: Yes <br />
 McKenna Stamp: Yes/No <br />
@@ -127,7 +127,7 @@ McKenna Stamp: Yes/No <br />
 <td>
 Robert Quitt: No <br />
 Quinten Yurek: maybe <br />
-Marga Fernandez: Yes <br />
+Marga Fernandez: No <br />
 Rachel Ottino: Yes/No <br />
 Mona Fariborzi: Yes <br />
 McKenna Stamp: Yes/No <br />
