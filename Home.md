@@ -19,3 +19,4 @@ Welcome to our wiki!
 ### Calender/Agenda
 * [Calender]()
 * [Pre-RoboCamp Meeting sign-up sheet](https://github.com/robertquitt/iaroc2015-option16b/wiki/Meetings-after-school-year)
+* [RoboCamp Meeting sign-up sheet](https://github.com/robertquitt/iaroc2015-option16b/wiki/Time-slots-for-RoboCamp-meetings)
