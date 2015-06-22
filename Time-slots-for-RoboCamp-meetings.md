@@ -13,7 +13,7 @@ Each student is expected to attend at least one 4-hour time slot **every day**. 
 
 ####Indicate your session times here
 **Example:** Gaurav Paryani: 1, 2-8 even, 9
-- Marga Fernandez: 1, ..., 9
+- Marga Fernandez: 1, 3, 5, 9
 - Robert Quitt: 1, ..., 9
 - Quinten Yurek: 1, ..., 9
 - Rachel Ottino: 1, ..., 9
